@@ -2,6 +2,8 @@
 
 电子信息工程背景，和 AI 一起把问题做成可以试用的工具。AI 参与研究、界面、代码实现与测试。
 
+[带着一个问题来，挑一件作品试试](https://weijia-lab.com/experiments/field-guide/)。两个人同屏合解一道棋谜，一个人用八分钟听辨 Swing，或看一段 Python 如何揭开月报里消失的回撤。[八件作品的数据与源码入口](https://github.com/Ericnotme/weijia-open-studio/tree/main/field-notes/choose-a-project)。
+
 ## 先试这三个
 
 ### 弈外 · YiWai Chess
