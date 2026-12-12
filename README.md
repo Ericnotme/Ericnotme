@@ -4,6 +4,8 @@
 
 [带着一个问题来，挑一件作品试试](https://weijia-lab.com/experiments/field-guide/)。两个人同屏合解一道棋谜，一个人用八分钟听辨 Swing，或看一段 Python 如何揭开月报里消失的回撤。[八件作品的数据与源码入口](https://github.com/Ericnotme/weijia-open-studio/tree/main/field-notes/choose-a-project)。
 
+**听一听** · [周杰伦《安静》里，哪个和弦最出乎模型的意料？](https://weijia-lab.com/research/music-surprisal/?utm_source=github&utm_medium=referral&utm_campaign=lab_entry&utm_content=profile) 分别试听谱例与预测和弦，再换一个模型，看答案会不会变。
+
 ## 先试这三个
 
 ### 弈外 · YiWai Chess
@@ -52,7 +54,7 @@
 
 [完整作品与源码索引](WORKS.md)：区分在线作品、已有源码与待发布源码。
 
-更多工具与实验：[个人实验室](https://weijia-lab.weijiaxian.chatgpt.site/)。
+更多工具与实验：[个人实验室](https://weijia-lab.com/?utm_source=github&utm_medium=referral&utm_campaign=lab_entry&utm_content=profile)。
 
 ## 社交媒体与联系
 
