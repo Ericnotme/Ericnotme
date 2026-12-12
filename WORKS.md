@@ -12,7 +12,7 @@
   - 已发布[清洁源码](https://github.com/Ericnotme/weijia-open-studio/tree/main/decision-lab-luck-and-judgment)，范围与运行方法见 EXPORT.md。
 - [见潮｜开源量化研究与模拟助手](https://strategy-lab.weijiaxian.chatgpt.site)
   - 已发布[清洁源码](https://github.com/Ericnotme/weijia-open-studio/tree/main/strategy-lab)，范围与运行方法见 EXPORT.md。
-- [鲜唯佳 · 个人实验室](https://weijia-lab.weijiaxian.chatgpt.site)
+- [鲜唯佳 · 个人实验室](https://weijia-lab.com/?utm_source=github&utm_medium=referral&utm_campaign=lab_entry&utm_content=works)
   - 已发布[清洁源码](https://github.com/Ericnotme/weijia-open-studio/tree/main/weijia-lab)，范围与运行方法见 EXPORT.md。 已排除文章、照片、PDF、邮箱与艺术展内容；占位素材不代表原站视觉。
 - [脑膜瘤 · 就诊准备](https://meningioma-visit-prep.weijiaxian.chatgpt.site)
   - 已发布[清洁源码](https://github.com/Ericnotme/weijia-open-studio/tree/main/meningioma-visit-prep)，范围与运行方法见 EXPORT.md。
